@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dev Sidecar proxy assistant",
+    "description": "Inspect and change the current Windows user's system proxy, test direct and proxied HTTPS connectivity to github.com and api.github.com, and get troubleshooting suggestions. Find it in Settings → Proxy assistant. Only the Windows system proxy (WinINET) is changed; Git and pnpm may need their own proxy configuration."
+  }
+}

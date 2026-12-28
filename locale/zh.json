@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dev Sidecar 网络代理助手",
+    "description": "在 DSH 设置中查看并修改当前 Windows 用户的系统代理，检测 github.com 与 api.github.com 的直连及代理连通性，并给出排障建议。入口：设置 → 网络代理助手。仅修改 Windows 系统代理（WinINET）；Git 与 pnpm 可能仍需单独配置代理。"
+  }
+}
